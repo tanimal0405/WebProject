@@ -1,0 +1,66 @@
+body{
+    background-image: url("https://mycutegraphics.com/backgrounds/stars/starbg56.gif");
+}
+h1{
+    font-family: Impact, fantasy, serif;
+}
+h1{
+    color:#ffffff;
+}
+h3{
+    color:#ffffff;
+}
+h4{
+    color:#ffffff;
+}
+li{
+    color:#ffffff;
+}
+.navbar {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    background-color: #ca0592;
+    padding: 0.5rem 1rem;
+  }
+  
+  .logo {
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.2rem;
+  }
+  
+  .nav-links {
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: end;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 1rem;
+  }
+  
+  .nav-links a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5rem;
+  }
+  
+  .nav-links a:hover {
+    background-color: #fa95d1;
+    border-radius: 4px;
+  }
+  
+  /* Responsive: stack items vertically on small screens */
+  @media (max-width: 600px) {
+    .navbar {
+      grid-template-columns: 1fr;
+    }
+  
+    .nav-links {
+      grid-auto-flow: row;
+      justify-items: start;
+      margin-top: 0.5rem;
+    }
+  }
+  
